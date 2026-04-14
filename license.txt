@@ -1,0 +1,5 @@
+(License Name) License
+
+Copyright (c) (Year) (Your Name)
+
+(License Information)
